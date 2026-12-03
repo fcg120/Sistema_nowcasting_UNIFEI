@@ -80,7 +80,6 @@ flowchart TD
 ├── J0LT30N_REV16.py        # Module 2 — operational nowcasting
 ├── requirements.txt
 ├── LICENSE                 # Proprietary license (all rights reserved)
-├── artigos/                # Dissertation and associated papers
 ├── antigos/                   # Old code and files, reference only
 ├── docs/METODOLOGIA.md
 ├── dados/                  # Not versioned — see dados/README.md
