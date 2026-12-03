@@ -1,7 +1,6 @@
 # ==============================================================================
 # ⚡ JOLTEON v15 | Joint Observational Tool for Extreme Overland Nowcasting ⚡
-# Sincronizado com EEVEE v9 (Frontiers R1/R2 Revision)
-# Unifica: DEAP + Onda Sintética TR-50 + WebGIS (Peak Arrival & Rising Limb) + Fig. 10
+# Unifica: DEAP + Onda Sintética TR-50 + WebGIS (Peak Arrival & Rising Limb)
 # ==============================================================================
 import os
 import sys
@@ -67,7 +66,7 @@ def abrir_html(caminho):
 
 print("\n" + "█" * 92)
 print("  JOLTEON v15 | Joint Observational Tool for Extreme Overland Nowcasting System  ".center(92))
-print("  SINCRONIZADO COM EEVEE v9 | WEBGIS DINÂMICO (RISING LIMB + PEAK ARRIVAL) & FIG. 10  ".center(92))
+print("  SINCRONIZADO COM EEVEE v9 | WEBGIS DINÂMICO (RISING LIMB + PEAK ARRIVAL)  ".center(92))
 print("█" * 92)
 print(f"  [STATUS] Núcleo de Processamento : ATIVO")
 print(f"  [STATUS] Motor WebGIS            : {'Ativado (Folium)' if HAS_FOLIUM else 'Desativado'}")
