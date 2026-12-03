@@ -1,31 +1,122 @@
-MIT License (with Academic Citation Requirement)
+LICENÇA PROPRIETÁRIA — TODOS OS DIREITOS RESERVADOS
+PROPRIETARY LICENSE — ALL RIGHTS RESERVED
 
-Copyright (c) 2026 Franz Costa Gonçalves
+Copyright (c) 2026 Franz Costa Gonçalves, Marina Batalini de Macedo e
+Maria Clara Fava — Mestrado Profissional em Engenharia Hídrica (MPEH),
+Universidade Federal de Itajubá (UNIFEI). Todos os direitos reservados.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+Software: EEVEE & JOLTEON — Sistema de previsão e monitoramento de cheias
+urbanas ("o Software"), incluindo o código-fonte, a documentação e demais
+arquivos deste repositório.
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+-------------------------------------------------------------------------
+PT-BR
+-------------------------------------------------------------------------
 
-Additionally, any academic, scientific, or technical publication, report,
-presentation, or derivative work that uses, adapts, or is based on this
-Software must cite the following reference:
+1. PERMISSÃO LIMITADA DE LEITURA E AVALIAÇÃO
+   É concedida permissão gratuita, não exclusiva, intransferível e
+   revogável para VISUALIZAR e LER o código-fonte exclusivamente para fins
+   de (a) avaliação acadêmica, incluindo bancas examinadoras e revisão por
+   pares (peer review) de publicações associadas; e (b) verificação da
+   metodologia descrita na dissertação e nos artigos relacionados. Para
+   essa finalidade é permitido executar o Software localmente, de forma
+   temporária e sem qualquer redistribuição.
 
-    GONÇALVES, Franz Costa; DE MACEDO, Marina Batalini; FAVA, Maria Clara.
-    Aplicação híbrida de método físico e Machine Learning para o mapeamento
-    de inundações e desastres hidrológicos. 2026. 114f. Dissertação
-    (Mestrado Profissional em Engenharia Hídrica) - Universidade Federal de
-    Itajubá, Itajubá, 2026.
+2. RESTRIÇÕES
+   Sem autorização prévia, expressa e por escrito dos titulares, é
+   PROIBIDO:
+   a) copiar, reproduzir, modificar, adaptar, traduzir ou criar obras
+      derivadas do Software, no todo ou em parte;
+   b) distribuir, publicar, sublicenciar, vender, alugar, emprestar ou de
+      qualquer outro modo disponibilizar o Software a terceiros;
+   c) usar o Software, ou partes dele, para fins comerciais, em produtos,
+      serviços, sistemas operacionais de alerta ou em ambientes de
+      produção;
+   d) usar o Software ou seu código para treinar, ajustar ou avaliar
+      sistemas de inteligência artificial de terceiros;
+   e) remover ou alterar avisos de direitos autorais, de licença ou de
+      autoria.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+3. CITAÇÃO OBRIGATÓRIA
+   Qualquer trabalho que mencione ou se baseie na metodologia do Software
+   deve citar:
+
+   GONÇALVES, Franz Costa; DE MACEDO, Marina Batalini; FAVA, Maria Clara.
+   Aplicação híbrida de método físico e Machine Learning para o mapeamento
+   de inundações e desastres hidrológicos. 2026. 114f. Dissertação
+   (Mestrado Profissional em Engenharia Hídrica) — Universidade Federal de
+   Itajubá, Itajubá, 2026.
+
+4. OUTRAS PERMISSÕES
+   Pedidos de uso, colaboração ou licenciamento diferente devem ser
+   enviados aos titulares (contato: ver perfil do repositório no GitHub).
+   Nenhuma permissão adicional é concedida de forma implícita.
+
+5. ISENÇÃO DE GARANTIA E DE RESPONSABILIDADE
+   O SOFTWARE É FORNECIDO "NO ESTADO EM QUE SE ENCONTRA", SEM GARANTIA DE
+   QUALQUER TIPO, EXPRESSA OU IMPLÍCITA, INCLUINDO, SEM LIMITAÇÃO, AS DE
+   COMERCIALIZAÇÃO, ADEQUAÇÃO A UM FIM ESPECÍFICO E NÃO VIOLAÇÃO. O
+   SOFTWARE É UM PROTÓTIPO DE PESQUISA E NÃO DEVE SER USADO COMO ÚNICA
+   BASE PARA DECISÕES DE PROTEÇÃO À VIDA, EVACUAÇÃO OU DEFESA CIVIL. EM
+   NENHUMA HIPÓTESE OS TITULARES SERÃO RESPONSÁVEIS POR QUAISQUER DANOS
+   DECORRENTES DO USO OU DA IMPOSSIBILIDADE DE USO DO SOFTWARE.
+
+6. RESCISÃO
+   Esta permissão termina automaticamente em caso de descumprimento de
+   qualquer termo acima, podendo ainda ser revogada a qualquer momento
+   pelos titulares.
+
+7. DADOS
+   Os dados de entrada do estudo de caso não fazem parte do Software e não
+   estão licenciados por este documento; pertencem às suas respectivas
+   fontes e instituições.
+
+-------------------------------------------------------------------------
+EN
+-------------------------------------------------------------------------
+
+1. LIMITED READ-AND-EVALUATE PERMISSION
+   Permission is granted, free of charge, on a non-exclusive,
+   non-transferable and revocable basis, to VIEW and READ the source code
+   solely for (a) academic evaluation, including examination committees
+   and peer review of associated publications, and (b) verification of the
+   methodology described in the related dissertation and articles. For
+   that purpose only, the Software may be run locally and temporarily,
+   without any redistribution.
+
+2. RESTRICTIONS
+   Without prior, express, written permission from the copyright holders,
+   you may NOT: (a) copy, reproduce, modify, adapt, translate or create
+   derivative works of the Software, in whole or in part; (b) distribute,
+   publish, sublicense, sell, rent, lend or otherwise make the Software
+   available to third parties; (c) use the Software or any part of it for
+   commercial purposes, in products, services, operational warning systems
+   or production environments; (d) use the Software or its code to train,
+   fine-tune or evaluate third-party AI systems; (e) remove or alter
+   copyright, license or attribution notices.
+
+3. MANDATORY CITATION
+   Any work that mentions or builds upon the Software's methodology must
+   cite the dissertation referenced in clause 3 of the Portuguese text.
+
+4. OTHER PERMISSIONS
+   Requests for use, collaboration or different licensing must be sent to
+   the copyright holders. No additional permission is granted by
+   implication.
+
+5. DISCLAIMER OF WARRANTY AND LIABILITY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. THE SOFTWARE IS A
+   RESEARCH PROTOTYPE AND MUST NOT BE USED AS THE SOLE BASIS FOR
+   LIFE-SAFETY, EVACUATION OR CIVIL-DEFENSE DECISIONS. IN NO EVENT SHALL
+   THE COPYRIGHT HOLDERS BE LIABLE FOR ANY DAMAGES ARISING FROM THE USE OF
+   OR INABILITY TO USE THE SOFTWARE.
+
+6. TERMINATION
+   This permission terminates automatically upon breach of any term above
+   and may be revoked at any time by the copyright holders.
+
+7. DATA
+   Case-study input data is not part of the Software and is not licensed
+   by this document; it belongs to its respective sources and institutions.
