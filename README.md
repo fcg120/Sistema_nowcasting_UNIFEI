@@ -84,7 +84,6 @@ Pipeline de **nowcasting**, que utiliza o que o EEVEE aprendeu:
 ├── J0LT30N_REV16.py        # Módulo 2 — nowcasting operacional
 ├── requirements.txt        # Dependências Python
 ├── LICENSE                 # Licença proprietária (todos os direitos reservados)
-├── artigos/                # Dissertação e artigos associados
 ├── antigos/                   # Códigos e arquivos antigos, só para consulta
 ├── docs/
 │   └── METODOLOGIA.md      # Explicação técnica detalhada de cada etapa
