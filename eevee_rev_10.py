@@ -99,7 +99,7 @@ def normalizar_texto(txt):
 
 
 print("\n" + "█" * 88)
-print(" EEVEE v9 | Extreme Event and Runoff Variable Extractor (Frontiers R1/R2 Revision) ")
+print(" EEVEE v9 | Extreme Event and Runoff Variable Extractor ")
 print("█" * 88)
 
 # ==========================================================
